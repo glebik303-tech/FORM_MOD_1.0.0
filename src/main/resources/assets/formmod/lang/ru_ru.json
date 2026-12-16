@@ -1,0 +1,23 @@
+{
+ "item.formmod.form": "FORM",
+ "key.categories.formmod": "FORM",
+ "ability.formmod.blade": "Кристальный клинок",
+ "key.formmod.blade": "Кристальный клинок",
+ "ability.formmod.golem": "Кулак голема",
+ "key.formmod.golem": "Кулак голема",
+ "ability.formmod.cannon": "Пламенная пушка",
+ "key.formmod.cannon": "Пламенная пушка",
+ "ability.formmod.vine": "Хищная лоза",
+ "key.formmod.vine": "Хищная лоза",
+ "ability.formmod.void": "УЛЬТА: Длань пустоты",
+ "key.formmod.void": "УЛЬТА: Длань пустоты",
+ "game.formmod.timing": "Точный удар",
+ "game.formmod.timing.hint": "Жми ПРОБЕЛ, когда метка в зелёной зоне",
+ "game.formmod.runes": "Память рун",
+ "game.formmod.runes.watch": "Запоминай...",
+ "game.formmod.runes.repeat": "Повтори стрелками или WASD",
+ "game.formmod.shards": "Охота на осколки",
+ "game.formmod.shards.hint": "Кликай по осколкам, пока есть время",
+ "message.formmod.cooldown": "Перезарядка: %s сек.",
+ "message.formmod.fail": "Трансформация сорвалась!"
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "formmod",
+  "version": "1.0.0",
+  "name": "FORM",
+  "description": "FORM: 4 abilities, 1 ultimate, transforming arm and minigames",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.formmod.FormMod"
+    ],
+    "client": [
+      "com.formmod.client.ClientSetup"
+    ]
+  },
+  "mixins": [
+    "formmod.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

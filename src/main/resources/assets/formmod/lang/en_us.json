@@ -1,0 +1,23 @@
+{
+ "item.formmod.form": "FORM",
+ "key.categories.formmod": "FORM",
+ "ability.formmod.blade": "Crystal Blade",
+ "key.formmod.blade": "Crystal Blade",
+ "ability.formmod.golem": "Golem Fist",
+ "key.formmod.golem": "Golem Fist",
+ "ability.formmod.cannon": "Flame Cannon",
+ "key.formmod.cannon": "Flame Cannon",
+ "ability.formmod.vine": "Hunter Vine",
+ "key.formmod.vine": "Hunter Vine",
+ "ability.formmod.void": "ULT: Void Hand",
+ "key.formmod.void": "ULT: Void Hand",
+ "game.formmod.timing": "Precise Strike",
+ "game.formmod.timing.hint": "Press SPACE while the marker is in the green zone",
+ "game.formmod.runes": "Rune Memory",
+ "game.formmod.runes.watch": "Memorize...",
+ "game.formmod.runes.repeat": "Repeat with arrows or WASD",
+ "game.formmod.shards": "Shard Hunt",
+ "game.formmod.shards.hint": "Click the shards before time runs out",
+ "message.formmod.cooldown": "Cooldown: %s s",
+ "message.formmod.fail": "Transformation failed!"
+}

@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.formmod.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "client": [
+    "ItemInHandRendererMixin",
+    "PlayerRendererMixin",
+    "HumanoidArmorLayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

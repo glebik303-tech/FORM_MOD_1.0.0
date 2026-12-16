@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["ADA", "ECE", "AGA"],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "D": { "item": "minecraft:diamond" },
+    "E": { "item": "minecraft:ender_pearl" },
+    "C": { "item": "minecraft:diamond_chestplate" },
+    "G": { "item": "minecraft:gold_block" }
+  },
+  "result": { "item": "formmod:form" }
+}
